@@ -170,6 +170,7 @@ def test_the_request_model_accepts_the_reddit_fields():
     fields — so PUT /setup/connections returned 200 and persisted nothing. The
     save looked like it worked and the credential never arrived.
     """
+    pytest.importorskip("fastapi")
     from api.main import ConnectionsBody
 
     fields = set(ConnectionsBody.model_fields)

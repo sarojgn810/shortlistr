@@ -173,6 +173,7 @@ def test_scan_is_not_due_during_the_boot_grace(isolated_settings, monkeypatch):
 
 
 def test_cv_save_api():
+    pytest.importorskip("fastapi")
     from api.main import create_app
     from fastapi.testclient import TestClient
 
@@ -188,6 +189,7 @@ def test_cv_save_api():
 
 
 def test_cv_preview_api():
+    pytest.importorskip("fastapi")
     from api.main import create_app
     from fastapi.testclient import TestClient
 
@@ -206,6 +208,7 @@ def test_cv_preview_api():
 
 
 def test_cv_delete_api():
+    pytest.importorskip("fastapi")
     from api.main import create_app
     from fastapi.testclient import TestClient
 

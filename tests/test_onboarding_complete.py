@@ -160,6 +160,7 @@ def test_wizard_flag_short_circuits_even_if_files_missing(isolated_onboarding):
 
 
 def test_setup_status_reports_inferred_complete(isolated_onboarding, monkeypatch):
+    pytest.importorskip("fastapi")
     from api.main import create_app
     from fastapi.testclient import TestClient
     from store.settings import set_automation_settings
