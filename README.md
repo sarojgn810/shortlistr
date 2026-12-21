@@ -376,6 +376,8 @@ More detail: [GETTING_STARTED.md §7](GETTING_STARTED.md#7-uninstall--remove-sho
 
 MIT. See [LICENSE](LICENSE).
 
+The prompt files in `modes/` adapt parts of [career-ops](https://github.com/santifer/career-ops) by Santiago Fernández de Valderrama (MIT). Its copyright notice is kept in [LICENSE](LICENSE).
+
 MIT does **not** grant rights under LinkedIn, Naukri, Apify, or employer Terms of Service. Use ethically; never auto-submit.
 
 ---
