@@ -19,6 +19,13 @@ except ImportError:
     FastAPI = None  # type: ignore
     BaseModel = object  # type: ignore
     File = UploadFile = None  # type: ignore
+    BackgroundTasks = Depends = HTTPException = None  # type: ignore
+
+    # _auth() calls Header(None) as a default argument, at import time. Without
+    # this stub the import dies with NameError before create_app() can say
+    # that FastAPI is missing.
+    def Header(default=None, **_kw):  # type: ignore[no-redef]
+        return default
 
 from api.auth import verify_token
 from config import SHORTLISTR_ROOT, DATA_DIR

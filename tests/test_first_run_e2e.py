@@ -161,6 +161,7 @@ def test_empty_profile_falls_back_to_generic_titles(fresh_clone, monkeypatch):
 
 def test_api_boots_and_reports_incomplete_setup(fresh_clone):
     """No profile, placeholder CV → the banner must say what is still needed."""
+    pytest.importorskip("fastapi")
     from bootstrap.seed import seed_local_files
     from api.main import create_app
     from fastapi.testclient import TestClient
@@ -187,6 +188,7 @@ def test_first_run_walkthrough(fresh_clone, monkeypatch):
     Every step uses the real FastAPI app against an isolated tree. LLM and Apify
     stay off so the path is deterministic and free.
     """
+    pytest.importorskip("fastapi")
     from bootstrap.seed import seed_local_files
     from api.main import create_app
     from fastapi.testclient import TestClient

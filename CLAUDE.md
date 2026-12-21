@@ -177,7 +177,7 @@ claims, and candidate PII sharing belong in private platform code — not here.
   can return a transient 500 — retry before treating it as a bug. **If live behavior
   contradicts green tests, check which code the server process is actually running
   before touching the algorithm.**
-- Current baseline: **1059 tests pass, 0 fail.** Keep it that way. An older generation of
+- Current baseline: **1207 tests pass, 40 skip, 0 fail** (with `automation/requirements.txt` installed; without FastAPI the API tests skip rather than fail). Keep it that way. An older generation of
   failures came from reading the live `config/profile.yml` instead of pinning their own
   targeting; they hid a real bug where saving a profile retargeted discovery but not scoring.
 - **`tests/test_discover_flow.py::test_progressive_persist_writes_after_each_source` is
